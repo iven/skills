@@ -1,6 +1,6 @@
 ---
 name: agent-prompts
-description: 编写或修改面向 Agent 的提示词（AGENTS.md、CLAUDE.md、SKILL.md、代码内嵌 prompt）时使用。
+description: Agent 提示词编写指南，在编写或修改面向 Agent 的提示词（AGENTS.md、CLAUDE.md、SKILL.md、代码内嵌 prompt），或者制定相关修改方案时自动使用。
 ---
 
 # Writing Agent Prompts
